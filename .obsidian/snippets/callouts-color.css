@@ -1,0 +1,19 @@
+/* Callouts personalizados para el Cerebro */
+.callout[data-callout="brain"] {
+  --callout-color: 124, 58, 237;
+}
+.callout[data-callout="mvp"] {
+  --callout-color: 0, 184, 148;
+}
+.callout[data-callout="ia"] {
+  --callout-color: 255, 159, 67;
+}
+.callout[data-callout="proyecto"] {
+  --callout-color: 0, 118, 255;
+}
+.callout[data-callout="check"] {
+  --callout-color: 0, 200, 83;
+}
+.callout[data-callout="alerta"] {
+  --callout-color: 255, 82, 82;
+}

@@ -1,0 +1,16 @@
+{
+  "accentColor": "#7c3aed",
+  "cssTheme": "",
+  "enabledCssSnippets": [
+    "dashboard",
+    "mermaid-big",
+    "callouts-color"
+  ],
+  "interfaceFontFamily": "Inter, Segoe UI, sans-serif",
+  "monospaceFontFamily": "JetBrains Mono, Fira Code, Cascadia Code, Consolas",
+  "nativeMenus": true,
+  "showViewHeader": true,
+  "textFontFamily": "Inter, Segoe UI, sans-serif",
+  "theme": "obsidian",
+  "translucency": false
+}

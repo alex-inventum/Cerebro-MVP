@@ -1,0 +1,38 @@
+{
+  "editor:insert-wikilink": [
+    {
+      "modifiers": ["Mod"],
+      "key": "K"
+    }
+  ],
+  "editor:open-search": [
+    {
+      "modifiers": ["Mod", "Shift"],
+      "key": "F"
+    }
+  ],
+  "graph:open": [
+    {
+      "modifiers": ["Mod", "Shift"],
+      "key": "G"
+    }
+  ],
+  "app:quick-switcher:open": [
+    {
+      "modifiers": ["Mod"],
+      "key": "P"
+    }
+  ],
+  "command-palette:open": [
+    {
+      "modifiers": ["Mod", "Shift"],
+      "key": "P"
+    }
+  ],
+  "templater-obsidian:insert-template": [
+    {
+      "modifiers": ["Mod"],
+      "key": "T"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+/* ===== DASHBOARD ===== */
+.dashboard {
+  padding: 20px;
+}
+
+.dashboard h1 {
+  font-size: 2.5em;
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.dashboard h2 {
+  font-size: 1.5em;
+  margin-top: 25px;
+  color: var(--accent);
+}
+
+.dashboard ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.dashboard ul li {
+  padding: 8px 12px;
+  margin: 4px 0;
+  background: var(--background-primary-alt);
+  border-radius: 8px;
+  border-left: 3px solid var(--accent);
+  transition: transform 0.2s;
+}
+
+.dashboard ul li:hover {
+  transform: translateX(4px);
+}
+
+/* ===== CALLOUTS COLORIDOS ===== */
+.callout[data-callout="brain"] {
+  --callout-color: 124, 58, 237;
+  --callout-icon: brain;
+}
+
+.callout[data-callout="mvp"] {
+  --callout-color: 0, 184, 148;
+  --callout-icon: target;
+}
+
+.callout[data-callout="ia"] {
+  --callout-color: 255, 159, 67;
+  --callout-icon: bot;
+}
+
+.callout[data-callout="proyecto"] {
+  --callout-color: 0, 118, 255;
+  --callout-icon: folder;
+}
+
+/* ===== TABLAS BONITAS ===== */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th {
+  background: var(--accent);
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 8px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+tr:hover {
+  background: var(--background-primary-alt);
+}
+
+/* ===== TAGS ===== */
+.tag {
+  background: var(--accent);
+  color: white !important;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+}
+
+/* ===== METADATA ===== */
+.metadata-container {
+  background: var(--background-primary-alt);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 16px;
+}

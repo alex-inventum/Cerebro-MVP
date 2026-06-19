@@ -1,0 +1,35 @@
+/* Diario - entrada diaria */
+.daily {
+  padding: 10px;
+}
+
+.daily h1 {
+  font-size: 2em;
+  text-align: center;
+}
+
+/* ===== TASK MANAGEMENT ===== */
+ul.contains-task-list {
+  padding-left: 0;
+}
+
+.task-list-item-checkbox {
+  margin-right: 8px;
+  transform: scale(1.2);
+}
+
+/* ===== MISC ===== */
+.markdown-preview-view blockquote {
+  border-left: 4px solid var(--accent);
+  background: var(--background-primary-alt);
+  padding: 10px 15px;
+  border-radius: 4px;
+}
+
+.markdown-source-view.mod-cm6 .cm-content {
+  padding-top: 20px;
+}
+
+.workspace-split.mod-left-split .workspace-tab-header-container {
+  background: var(--background-primary);
+}

@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "693782e250de2c68",
+    "type": "split",
+    "children": [
+      {
+        "id": "24c45f86798be0d0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d67a4b10ec5e6eae",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_cerebro/prompts-ia.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "prompts-ia"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2a9fd1860ca0104f",
+    "type": "split",
+    "children": [
+      {
+        "id": "1dcf98a48f672e59",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3d61541f0bdef848",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "1d3b166a4b69a365",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "f391cd808f01c7b9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "788b75e4f389f4f6",
+    "type": "split",
+    "children": [
+      {
+        "id": "6b68b2db99d9c043",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "de730b5793ea6ac4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "_cerebro/prompts-ia.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de prompts-ia"
+            }
+          },
+          {
+            "id": "f14ff3e0cfff80ab",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "_cerebro/prompts-ia.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de prompts-ia"
+            }
+          },
+          {
+            "id": "f637c1493f9a9d0e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "fe93111535b9b696",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "7791d93a48c87a0f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "_cerebro/prompts-ia.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de prompts-ia"
+            }
+          },
+          {
+            "id": "7e705737d87df3c7",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "obsidian-git:Open Git source control": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-excalidraw-plugin:Nuevo Bosquejo": false,
+      "omnisearch:Omnisearch": false
+    }
+  },
+  "active": "d67a4b10ec5e6eae",
+  "lastOpenFiles": [
+    "_cerebro/plantilla-mvp.md",
+    "_cerebro/optimizacion.md",
+    "_cerebro/flujo-de-trabajo.md",
+    "_cerebro/sistema-mvp.md",
+    "proyectos/ejemplo-tu-primer-mvp.md",
+    "recursos/herramientas-ia.md",
+    "_cerebro/Sin título.base"
+  ]
+}
